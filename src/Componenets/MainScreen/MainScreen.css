@@ -1,0 +1,65 @@
+.maintechstack{
+    background-color: rgb(241, 239, 239);
+    padding: 1%;
+    margin: 2%;
+    height: 100vh;
+}
+
+.techstack{
+    margin: 1%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    grid-gap: 10px;
+}
+
+.eachtechstack{
+    padding: 5%;
+    justify-content:center;
+    background-color: #fafafa;
+    border-radius: 10px;
+    display: inline-block; 
+    transition: 0.3s;
+    margin: 5%;
+}
+
+.eachtechstack:hover{
+    cursor: pointer;
+    background-color: #14b853;
+    color: #fff;
+}
+
+.techtitle{
+    justify-content: end;
+}
+
+.eachtechstack img{
+    width: 200px;
+    height: 120px;
+    object-fit: contain;
+}
+.eachtechstackAdmin img {
+    width: 215px;
+    height: 145px;
+    object-fit: contain;
+}
+
+.starttest{
+    background: #10ac2d;
+    margin: 5%;
+    border-radius: 4%;
+    padding: 4%;
+    padding-left: 19%;
+    padding-right: 19%;
+    display: inline-block;
+    color: #fff;
+}
+
+.starttest:hover{
+    background: #090788;
+    cursor:pointer;
+    color: #fff;
+}
+
+
+
+  

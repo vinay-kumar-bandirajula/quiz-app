@@ -1,0 +1,114 @@
+.container-fluid {
+    padding: 0;
+    margin: 0 auto;
+    overflow: hidden;
+}
+
+.main-navbar-2 {
+    display: -webkit-box;
+    background-color: #212121;
+    height: 78px;
+}
+
+.image-2 {
+    padding-top: 2px;
+    padding-left: 50px;
+}
+
+.data-imgg {
+    padding-left: 102px;
+    padding-bottom: 19px;
+}
+
+.py-class {
+    display: flex;
+    padding-top: 80px;
+    padding-left: 130px;
+}
+
+.py-header {
+    font-size: 24px;
+    padding-left: 14px;
+    font-weight: 600;
+}
+
+.levels {
+    display: flex;
+    flex-direction: row;
+}
+
+#addCourse-1 {
+    background: #4B00B2;
+    width: 190px;
+    height: 45px;
+    margin-left: 750px;
+    top: 129px;
+    border-radius: 50px;
+}
+
+.mClass-1 {
+    padding-top: 150px;
+    box-sizing: border-box;
+    border-radius: 50px;
+}
+
+.mb-body {
+    width: 400px;
+    height: 396px;
+    background: #FFFFFF;
+    border-radius: 0px;
+}
+
+/* .next-button-1{
+    /* Rectangle 81 */
+/* width: 147px;
+    height: 40px;
+    background: #4B00B2;
+    /* margin-left: 130px; */
+/* border-radius: 50px;
+    border: none;
+    color: #fff;
+    font-size: 22px;
+    font-family: 'Inter';
+    font-style: normal;
+} */
+.next-button-2 {
+    margin-left: 190px;
+    background: #4B00B2;
+    border: none;
+    border-radius: 10px;
+    width: 147px;
+    height: 30px;
+    color: #fff;
+    font-size: 22px;
+    font-family: 'Inter';
+    font-style: normal;
+}
+
+.addCourse-img {
+    position: absolute;
+    bottom: 100px;
+    left: 50%;
+    /* Move it to the center horizontally */
+    transform: translateX(-50%);
+    /* Center it exactly */
+
+}
+
+.adding-modules {
+    width: 446px;
+    height: 39px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 29px;
+    /* identical to box height */
+    color: #555555;
+}
+
+.form-class {
+    font-family: "Inter";
+    font-style: normal;
+    font-size: 18px;
+}

@@ -1,0 +1,132 @@
+/* Qcards.css */
+.py-class3{
+    display: flex;
+    padding-top: 80px;
+    padding-left: 0px;
+}
+.addModules-2{
+    display: flex;
+    flex-direction: row;
+}
+#addQuestion-4{
+    background: #4B00B2;
+    color: #fff;
+    width: 150px;
+    height: 45px;
+    margin-left: 460px;
+    top: 129px;
+    border-radius: 50px;
+    font-family: "Inter";
+    font-size: 20px;
+}
+#addCourse-4 {
+    width: 147px;
+    height: 45px;
+    margin-left: 40px; 
+    border-radius: 50px;
+    border: 1px solid  #4B00B2;
+    background: none;
+    color: #000;
+    font-family: "Inter";
+    font-size: 20px;
+    font-style: normal;
+}
+
+.card-5 {
+    width: 1200px;
+    padding: 30px 0px 0px 60px;
+    background-color: #fff;
+    border-radius: 10px;
+    margin: 30px 120px; /* Adjust margin as needed */
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.1);
+    border: 1px solid lightgray;
+}
+
+
+.card-header {
+    width: 556px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 29px;
+    color: #000;
+    /* border-bottom: 1px solid #ccc; */
+}
+.next-button-4{
+    background-color: #4B00B2;
+    color: #ffffff;
+    border-radius: 50px;
+    width: 130px;
+    height: 45px;
+    margin-right: 170px;
+    border: none;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 29px;
+}
+.options-container {
+    display: flex;
+    flex-direction: column;
+    gap: 20px; /* Adjust the gap as needed */
+    padding-top: 30px;
+    height: auto; /* Adjust the height as needed */
+}
+
+.option-row {
+    display: flex;
+    gap: 10px; /* Adjust the gap as needed */
+    flex-wrap: wrap; /* Allow options to wrap to the next line */
+    margin-left: 0px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 29px;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+/* Modify the option style */
+.option {
+    display: flex;
+    align-items: center;
+    margin: 10px;
+    border-radius: 10px;
+    padding: 10px;
+    width: 37%;
+    min-height: 60px; /* Set a minimum height for the options */
+}
+
+/* Modify the radio style */
+.radio {
+    cursor: pointer;
+    margin-left: 60px;
+    width: 24px;
+}
+
+/* Add a new CSS class for the option text */
+.option-text {
+    flex: 1; /* Allow the text to take up the remaining space */
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 22px;
+    line-height: 29px;
+    color: rgba(0, 0, 0, 0.7);
+}
+
+
+.radio.custom-radio-width {
+    width: 400px; /* Set a fixed width for custom-width radio buttons */
+    height: 44px; /* Set a fixed height for custom-width radio buttons */
+}
+.option-A,.option-B,.option-C,.option-D{
+    height: 45px;
+}
+.radio:checked + .option {
+    background-color: #4B00B2;
+    color: white;
+}
+

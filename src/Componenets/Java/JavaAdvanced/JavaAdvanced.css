@@ -1,0 +1,52 @@
+.card-2{
+    width: 180px;
+    height: 200px;
+    padding-left: 0px;
+}
+#c-items{
+ padding-top: 20px;
+ padding-left: 107px;
+}
+.level-1{
+    width: 115px;
+    margin-left: -10px;
+    border-radius: 50px;
+}
+.py-header{
+    font-family: 'Inter';
+    font-size: 24px;
+}
+.py-class-3{
+    display: flex;
+    padding-top: 80px;
+    padding-right: 0px;
+}
+.card-title {
+    font-family: 'Inter';
+    font-weight: 600;
+}
+#addCourse-3{
+    background-color: none;
+    color: #000;
+    border-radius: 50px;
+    width: 190px;
+    height: 45px;
+    margin-left: 850px;
+    border: 1px solid #4B00B2;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 29px;
+}
+.exam-details{
+    display: flex;
+    flex-direction: row;
+    margin-left: 150px;
+}
+.exam-details p {
+    margin-right: 20px;
+    font-family: 'Inter';
+    font-style: normal;
+    font-size: 18px;
+}

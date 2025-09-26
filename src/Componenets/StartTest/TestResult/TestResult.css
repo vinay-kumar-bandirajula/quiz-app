@@ -1,0 +1,41 @@
+.resultsmain{
+    background: rgb(243, 244, 245); 
+    margin: 2%;
+ 
+    margin-left: 25%;
+    margin-right: 25%;
+ 
+    
+    padding: 2%;
+ }
+ .answers{
+     margin-left: auto; 
+     margin-right: 0;
+     float: inherit;
+     flex-direction: column;
+     text-align:left
+ }
+
+
+ #homescreen_btn{
+    background: #40c458;
+    border-radius: 4%;
+    padding: 2%;
+    padding-left: 5%;
+    padding-right: 5%;
+    width: fit-content;
+    display: inline-block;
+    color: #fff;
+    border-color: transparent;
+    font-size: 15px;
+    margin-bottom: 1%;
+    transition: 0.5s;
+    align-content: center;
+}
+
+
+#homescreen_btn:hover{
+    background: #2c943f;
+    cursor:pointer;
+    color: #fff;
+}

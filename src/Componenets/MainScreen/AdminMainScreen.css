@@ -1,0 +1,154 @@
+/* Rectangle 1 */
+.container-fluid{
+    padding: 0;
+    margin: 0 auto;
+    overflow: hidden; 
+ }
+ .main-navbar{
+    background-color: #212121;  
+    height: 70px;
+ }
+ .image-1{
+    padding-top: 15px;
+    padding-left: 70px;
+ }
+ .data-img{
+    padding-left: 120px;
+    padding-bottom: 18px;
+ }
+ .wlcm-admin{
+    padding-top: 50px;
+    padding-left: 100px;
+    font-family: "Inter";
+    font-style: normal;
+ }
+ .span-admin{
+    color: #000000;
+    font-family: 'Inter';
+    font-size: 22px;
+    font-weight: 600;
+ }
+ .course-class{
+    display: flex;
+    justify-content: space-between;
+    padding-top: 30px;
+    padding-left: 100px;
+    font-family: 'Inter';
+    font-size: 26px;
+    font-weight: bold;
+    font-style: normal;
+    color: #212121;
+ }
+ 
+ .button{
+    padding-right: 180px;
+    font-family: 'Inter';
+    font-size: 22px;
+    font-style: normal;
+ }
+ .add-course{
+    background-color: #4B00B2;
+    color: #ffffff;
+    border-radius: 50px;
+    width: 180px;
+    height: 45px;
+    border: none;
+    font-family: 'Inter';
+    font-style: normal;
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 29px;
+ }
+ 
+ .crd-items{
+    margin: 10px;
+    width: 100%;
+    max-width: 310px; 
+ }
+ .card{
+    width: 280px;
+    height: 260px;  
+    background: #FFFFFF;
+    border: 1px solid #D9D9D9;
+    box-shadow: 0px 16px 32px rgba(0, 0, 0, 0.08);
+    border-radius: 15px;
+ }
+ 
+ .card-body {
+    display: flex;
+    flex-direction: column;
+    align-items: center; /* Center items vertically */
+    justify-content: center; /* Center items horizontally */
+    text-align: center; /* Center text horizontally */
+  }
+  .card-text {
+    font-family: 'Inter';
+    font-size: 24px;
+    font-style: normal;
+    font-weight: 500;
+    padding-bottom: 35px;
+     /* Adjust as needed */
+  }
+ .button-course{
+    padding-top: 0px;
+    width: 207px;
+    height: 48px;
+    background: #212121;
+    border-radius: 50px;
+    color: #fff;
+    font-family: 'Inter';
+    font-style: normal;
+    font-size: 20px;
+ }
+ .mClass{
+    padding-top: 400px;
+    box-sizing: border-box;
+    border-radius: 50px;
+ }
+ .mbClass{
+    position: absolute;
+    width: 380px;
+    height: 460px;
+    left: calc(50% - 480px/2);
+    top: calc(50% - 560px/2); 
+    background: #FFFFFF;
+ }
+ .course-block{
+   width: 300px;
+   margin-left: 10px;
+ }
+ .url-txt{
+    box-sizing: border-box;
+    width: 300px;
+    margin-left: 10px;
+ /* top: 490px; */
+    border: 3px dashed #D3D3D3;
+    border-radius: 8px;
+ }
+ .nt-class{
+    padding-top: 30px;
+    align-items: center;
+    padding-left: 69px;
+ }
+  .nxt-button{
+    background: #4B00B2;
+    width: 190px;
+    height: 45px;
+    border-radius: 50px;
+    border: none;
+    color: #fff;
+ }
+ .nxt-button:hover {
+    background: #4B00B2; /* Background color on hover (same as normal) */
+    color: #fff; /* Text color on hover (same as normal) */
+ }
+ .nxt-button:active{
+   outline: none;
+ }
+ 
+ 
+ 
+ 
+ 
+ 
+  

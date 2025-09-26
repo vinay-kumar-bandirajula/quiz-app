@@ -1,0 +1,36 @@
+.testsa {
+    background: rgb(243, 244, 245);
+    margin: 2%;
+    margin-left: 25%;
+    margin-right: 25%;
+    padding: 2%;
+    text-align: left
+}
+
+.answersa {
+    margin-left: auto;
+    margin-right: 0;
+    float: inherit;
+    flex-direction: column;
+    text-align: left
+}
+
+
+#questions {
+    border-radius: 5%;
+    color: #000;
+    background-color: #ffffff;
+    margin: 0.2%;
+    padding: 1%;
+    padding-left: 1%;
+    padding-right: 1%;
+    border-color: transparent;
+    transition: 1s;
+}
+
+
+#questions:hover {
+    cursor: pointer;
+    background-color: #0c8523;
+    color: #fff;
+}
